@@ -1,0 +1,42 @@
+# Git Configuration
+# This file will be symlinked to ~/.gitconfig
+
+[user]
+	name = YOUR_NAME_HERE
+	email = safiaullahasra@gmail.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	editor = nano
+	autocrlf = input
+
+[pull]
+	rebase = false
+
+[push]
+	default = simple
+
+[color]
+	ui = auto
+
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	ci = commit
+	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+	last = log -1 HEAD
+	unstage = reset HEAD --
+	amend = commit --amend --no-edit
+
+[diff]
+	tool = default-difftool
+
+[merge]
+	tool = default-mergetool
+
+[credential]
+	helper = osxkeychain
+

@@ -1,0 +1,40 @@
+# Dotfiles .gitignore
+
+# Backup files
+*.backup
+*.bak
+*_backup_*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Private/sensitive files (DO NOT COMMIT)
+secrets.sh
+.env
+.env.local
+*.key
+*.pem
+.claude.json
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# Node
+node_modules/
+
